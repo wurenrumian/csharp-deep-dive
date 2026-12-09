@@ -1,0 +1,268 @@
+/* ------------------------------------------------------------------
+   C# 深潜 · 视觉系统
+   只做三件事：收紧排版、给「裸机 / 语法糖」统一标记、让代码块读起来舒服。
+   ------------------------------------------------------------------ */
+
+:root {
+  --vp-c-brand-1: #512bd4;
+  --vp-c-brand-2: #6a45e8;
+  --vp-c-brand-3: #8a6bf0;
+  --vp-c-brand-soft: rgba(81, 43, 212, 0.14);
+
+  --vm-bare: #0f766e;
+  --vm-sugar: #b45309;
+  --vm-pitfall: #b91c1c;
+  --vm-deep: #4338ca;
+  --vm-recap: #475569;
+
+  --vp-font-family-base: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC', 'Helvetica Neue', Arial, sans-serif;
+  --vp-font-family-mono: 'JetBrains Mono', 'Cascadia Code', 'SF Mono', Consolas,
+    'Liberation Mono', Menlo, monospace;
+}
+
+.dark {
+  --vp-c-brand-1: #a58bff;
+  --vp-c-brand-2: #8a6bf0;
+  --vp-c-brand-3: #6a45e8;
+
+  --vm-bare: #5eead4;
+  --vm-sugar: #fbbf24;
+  --vm-pitfall: #fca5a5;
+  --vm-deep: #a5b4fc;
+  --vm-recap: #94a3b8;
+}
+
+/* 正文：行高与段落间距稍微放开一点，长文更好读 */
+.vp-doc {
+  line-height: 1.78;
+}
+
+.vp-doc p,
+.vp-doc li {
+  text-wrap: pretty;
+}
+
+.vp-doc h1 {
+  letter-spacing: -0.012em;
+}
+
+.vp-doc h2 {
+  margin-top: 3rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--vp-c-divider);
+  letter-spacing: -0.006em;
+}
+
+.vp-doc h3 {
+  margin-top: 2rem;
+}
+
+.vp-doc table {
+  display: table;
+  width: 100%;
+  font-size: 0.94em;
+}
+
+.vp-doc blockquote {
+  border-left: 3px solid var(--vp-c-brand-3);
+  color: var(--vp-c-text-2);
+  font-style: normal;
+}
+
+/* 代码：行内代码不要那么刺眼，块代码收紧行号边距 */
+.vp-doc :not(pre) > code {
+  background: var(--vp-c-default-soft);
+  color: var(--vp-c-text-1);
+  font-weight: 500;
+  padding: 0.15em 0.4em;
+}
+
+.vp-doc div[class*='language-'] {
+  border-radius: 10px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.dark .vp-doc div[class*='language-'] {
+  box-shadow: none;
+}
+
+/* ------------------------------------------------------------------
+   自定义块：::: bare / sugar / pitfall / deep / recap
+   ------------------------------------------------------------------ */
+
+.vm-block {
+  position: relative;
+  margin: 1.6rem 0;
+  padding: 0.4rem 1.1rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid var(--vp-c-divider);
+  border-left-width: 3px;
+  background: var(--vp-c-bg-soft);
+}
+
+.vm-block > .vm-block-title {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0.6rem 0 0.4rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  line-height: 1.5;
+}
+
+.vm-block-icon {
+  font-size: 0.7rem;
+}
+
+.vm-block > .vm-block-title + * {
+  margin-top: 0.5rem;
+}
+
+.vm-block > :last-child {
+  margin-bottom: 0;
+}
+
+.vm-block p {
+  font-size: 0.98em;
+}
+
+.vm-block-bare {
+  border-left-color: var(--vm-bare);
+}
+.vm-block-bare > .vm-block-title {
+  color: var(--vm-bare);
+}
+
+.vm-block-sugar {
+  border-left-color: var(--vm-sugar);
+}
+.vm-block-sugar > .vm-block-title {
+  color: var(--vm-sugar);
+}
+
+.vm-block-pitfall {
+  border-left-color: var(--vm-pitfall);
+}
+.vm-block-pitfall > .vm-block-title {
+  color: var(--vm-pitfall);
+}
+
+.vm-block-deep {
+  border-left-color: var(--vm-deep);
+}
+.vm-block-deep > .vm-block-title {
+  color: var(--vm-deep);
+}
+
+.vm-block-recap {
+  border-left-color: var(--vm-recap);
+  background: transparent;
+}
+.vm-block-recap > .vm-block-title {
+  color: var(--vm-recap);
+}
+
+/* ------------------------------------------------------------------
+   首页
+   ------------------------------------------------------------------ */
+
+.VPHero .name {
+  background: linear-gradient(120deg, #512bd4 10%, #8a6bf0 60%, #22d3ee 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+}
+
+.VPHero .text {
+  letter-spacing: -0.02em;
+}
+
+.VPFeature {
+  border-radius: 12px;
+}
+
+/* 首页六阶段卡片 */
+.vm-stage-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  margin: 1.6rem 0 3rem;
+}
+
+.vm-stage-grid a {
+  display: block;
+  padding: 18px 20px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.vm-stage-grid a:hover {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+
+.vm-stage-grid .stage-num {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--vp-c-brand-1);
+  font-weight: 700;
+}
+
+.vm-stage-grid .stage-name {
+  display: block;
+  margin: 0.35rem 0 0.3rem;
+  font-size: 1.02rem;
+  font-weight: 650;
+  color: var(--vp-c-text-1);
+}
+
+.vm-stage-grid .stage-desc {
+  display: block;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--vp-c-text-2);
+}
+
+/* 路线图页 */
+.vm-chapter-list {
+  display: grid;
+  gap: 6px;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  list-style: none;
+}
+
+.vm-chapter-list li {
+  display: flex;
+  gap: 0.7rem;
+  align-items: baseline;
+  padding: 0.4rem 0.2rem;
+  border-bottom: 1px dashed var(--vp-c-divider);
+}
+
+.vm-chapter-list .n {
+  flex: none;
+  width: 2rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+  color: var(--vp-c-brand-1);
+  font-size: 0.86rem;
+}
+
+.vm-chapter-list .t {
+  color: var(--vp-c-text-1);
+}
+
+.vm-chapter-list .d {
+  color: var(--vp-c-text-3);
+  font-size: 0.86rem;
+}
