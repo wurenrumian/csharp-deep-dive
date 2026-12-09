@@ -73,5 +73,5 @@ title: 路线图
 </ul>
 
 <div class="vm-stage-grid" style="margin-top:2.4rem">
-  <a href="/guide/00-why"><span class="stage-num">Start here</span><span class="stage-name">0. 为什么先不吃糖</span><span class="stage-desc">先约定这门课的写法与判断标准。</span></a>
+  <a href="guide/00-why"><span class="stage-num">Start here</span><span class="stage-name">0. 为什么先不吃糖</span><span class="stage-desc">先约定这门课的写法与判断标准。</span></a>
 </div>

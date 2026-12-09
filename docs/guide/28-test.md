@@ -4,7 +4,7 @@ title: 28. 单元测试：可验证的设计
 
 # 28. 单元测试：可验证的设计
 
-第 26 章的 [`OrderService`](/guide/26-di) 现在通过构造器拿到一个 `IOrderRepository`。这个改动当时是为了「能换实现」。
+第 26 章的 [`OrderService`](26-di) 现在通过构造器拿到一个 `IOrderRepository`。这个改动当时是为了「能换实现」。
 
 这个改动还能让你不连数据库就验证一条业务规则。
 

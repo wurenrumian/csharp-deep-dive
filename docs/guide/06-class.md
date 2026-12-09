@@ -325,7 +325,7 @@ Unhandled exception. System.NullReferenceException: Object reference not set to 
 
 `class` 把「状态」和「能对状态做的操作」绑成了一个单元。`new` 做四件事：分配、清零、构造、返回地址。变量里存的是地址，不是对象，所以 `==` 默认比地址，`null` 表示没有对象，GC 按可达性回收。
 
-看到一个 `class`，先问它的字段在哪个对象上，再问谁能改它。[第 7 章](/guide/07-encapsulation)回答第二个问题，[第 8 章](/guide/08-struct)会把第一个问题反过来问一遍。
+看到一个 `class`，先问它的字段在哪个对象上，再问谁能改它。[第 7 章](07-encapsulation)回答第二个问题，[第 8 章](08-struct)会把第一个问题反过来问一遍。
 
 ::: recap
 

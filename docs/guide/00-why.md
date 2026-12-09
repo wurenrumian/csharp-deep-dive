@@ -123,4 +123,4 @@ dotnet new console
 
 ---
 
-下一章：[1. 一个程序的最小构成](/guide/01-hello)
+下一章：[1. 一个程序的最小构成](01-hello)

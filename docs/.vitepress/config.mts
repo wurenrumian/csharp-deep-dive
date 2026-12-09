@@ -47,17 +47,23 @@ function blockPlugin(md: any) {
 
 const CH = 'guide/'
 
+// 部署在 https://wurenrumian.github.io/csharp-deep-dive/ 下，
+// 站点资源与路由都以此为前缀。
+const BASE = '/csharp-deep-dive/'
+
 export default defineConfig({
   lang: 'zh-CN',
   title: 'C# 深潜',
   description: '先不用语法糖，看清 C# 的骨架，再回头吃糖，最后体会工程之美。',
+
+  base: BASE,
 
   cleanUrls: true,
   lastUpdated: true,
   metaChunk: true,
 
   head: [
-    ['link', { rel: 'icon', href: '/logo.svg' }],
+    ['link', { rel: 'icon', href: `${BASE}logo.svg` }],
     ['meta', { name: 'theme-color', content: '#512bd4' }]
   ],
 

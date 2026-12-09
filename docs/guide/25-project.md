@@ -88,7 +88,7 @@ title: 25. csproj、解决方案与 NuGet
 | `TreatWarningsAsErrors` | `true` | 先用 `WarningsAsErrors` 只锁几个关键警告 | 警告变错误，CI 上拦得住 |
 | `LangVersion` | 不写（跟 SDK 走） | 写死 `latest` 会随 SDK 漂移 | 语法版本，与运行时版本是两件事 |
 
-`Nullable` 打开后，`string?` 和 `string` 才会被区分对待（详见[第 24 章](/guide/24-nullable)）。老项目迁移时这一步最痛，打开当天可能冒出几百条警告。别一次性全开：可以先按目录加 `#nullable enable`，或者先开 `Nullable` 再用 `<WarningsNotAsErrors>` 放行存量告警，只要求新代码干净。
+`Nullable` 打开后，`string?` 和 `string` 才会被区分对待（详见[第 24 章](24-nullable)）。老项目迁移时这一步最痛，打开当天可能冒出几百条警告。别一次性全开：可以先按目录加 `#nullable enable`，或者先开 `Nullable` 再用 `<WarningsNotAsErrors>` 放行存量告警，只要求新代码干净。
 
 `ImplicitUsings` 打开后，SDK 会生成一个文件塞进 `obj/`：
 

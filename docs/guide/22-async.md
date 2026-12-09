@@ -307,7 +307,7 @@ private struct FooStateMachine : IAsyncStateMachine
 
 `Task.WhenAll` 等所有任务结束，任何一个失败都会让组合任务失败，`await` 时抛第一个异常。`Task.WhenAny` 只等最先完成的那一个，其余任务还在后台跑，你要么继续等，要么主动取消。
 
-取消靠传 `CancellationToken`，不靠强杀线程的 `Thread.Abort`。这套机制是协作式的，被调用方在安全点调 `ThrowIfCancellationRequested()`，主动抛 `OperationCanceledException`。上面例子用 `CancellationTokenSource(250)` 定时取消，输出 `已取消`。只要接口支持，就把令牌一路往下传，[第 27 章](/guide/27-async-eng)会展开工程写法。
+取消靠传 `CancellationToken`，不靠强杀线程的 `Thread.Abort`。这套机制是协作式的，被调用方在安全点调 `ThrowIfCancellationRequested()`，主动抛 `OperationCanceledException`。上面例子用 `CancellationTokenSource(250)` 定时取消，输出 `已取消`。只要接口支持，就把令牌一路往下传，[第 27 章](27-async-eng)会展开工程写法。
 
 ## 四个坑
 

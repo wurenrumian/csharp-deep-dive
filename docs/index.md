@@ -31,12 +31,12 @@ features:
 这门课的路线正好反过来。
 
 <div class="vm-stage-grid">
-  <a href="/guide/01-hello"><span class="stage-num">Stage Ⅰ</span><span class="stage-name">裸机</span><span class="stage-desc">一个程序由什么构成。类型、栈与堆、表达式、控制流、方法。全部展开写。</span></a>
-  <a href="/guide/06-class"><span class="stage-num">Stage Ⅱ</span><span class="stage-name">对象</span><span class="stage-desc">class 与 struct 的分岔口，手写属性，接口与多态，以及继承什么时候是个陷阱。</span></a>
-  <a href="/guide/11-array"><span class="stage-num">Stage Ⅲ</span><span class="stage-name">集合与泛型</span><span class="stage-desc">数组的边界，装箱的代价，手写 MyList&lt;T&gt;，拆开 foreach 看迭代协议。</span></a>
-  <a href="/guide/15-delegate"><span class="stage-num">Stage Ⅳ</span><span class="stage-name">行为与失败</span><span class="stage-desc">委托、事件、异常、资源所有权。C# 的「控制反转」从这里开始。</span></a>
-  <a href="/guide/19-property-sugar"><span class="stage-num">Stage Ⅴ</span><span class="stage-name">语法糖总攻</span><span class="stage-desc">自动属性、lambda、闭包、扩展方法、LINQ、async/await、模式匹配、可空性。</span></a>
-  <a href="/guide/25-project"><span class="stage-num">Stage Ⅵ</span><span class="stage-name">工程之美</span><span class="stage-desc">csproj、NuGet、依赖注入、并发、测试、性能。把语言变成能交付的东西。</span></a>
+  <a href="guide/01-hello"><span class="stage-num">Stage Ⅰ</span><span class="stage-name">裸机</span><span class="stage-desc">一个程序由什么构成。类型、栈与堆、表达式、控制流、方法。全部展开写。</span></a>
+  <a href="guide/06-class"><span class="stage-num">Stage Ⅱ</span><span class="stage-name">对象</span><span class="stage-desc">class 与 struct 的分岔口，手写属性，接口与多态，以及继承什么时候是个陷阱。</span></a>
+  <a href="guide/11-array"><span class="stage-num">Stage Ⅲ</span><span class="stage-name">集合与泛型</span><span class="stage-desc">数组的边界，装箱的代价，手写 MyList&lt;T&gt;，拆开 foreach 看迭代协议。</span></a>
+  <a href="guide/15-delegate"><span class="stage-num">Stage Ⅳ</span><span class="stage-name">行为与失败</span><span class="stage-desc">委托、事件、异常、资源所有权。C# 的「控制反转」从这里开始。</span></a>
+  <a href="guide/19-property-sugar"><span class="stage-num">Stage Ⅴ</span><span class="stage-name">语法糖总攻</span><span class="stage-desc">自动属性、lambda、闭包、扩展方法、LINQ、async/await、模式匹配、可空性。</span></a>
+  <a href="guide/25-project"><span class="stage-num">Stage Ⅵ</span><span class="stage-name">工程之美</span><span class="stage-desc">csproj、NuGet、依赖注入、并发、测试、性能。把语言变成能交付的东西。</span></a>
 </div>
 
 ## 怎么读

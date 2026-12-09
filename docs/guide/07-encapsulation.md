@@ -319,7 +319,7 @@ setter 里只该做内存操作和 O(1) 的校验。要落盘就给一个显式�
 
 ::: pitfall struct 的属性返回副本
 
-[第 8 章](/guide/08-struct)会细讲，这里先记一句：
+[第 8 章](08-struct)会细讲，这里先记一句：
 
 如果 `_inner` 是 `struct`，那么 `get` 返回的是它的**副本**。所以 `obj.Inner.X = 5` 连编译都过不去（CS1612），而 `obj.Inner.Increment()` 编译得过、改的却是那个临时副本。在 `class` 上成立的「属性就是字段」的直觉，在 `struct` 上会整个失效。
 :::

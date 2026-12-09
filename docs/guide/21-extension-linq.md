@@ -4,7 +4,7 @@ title: 21. 扩展方法与 LINQ
 
 # 21. 扩展方法与 LINQ
 
-[第 14 章](/guide/14-ienumerable)你用 `yield return` 写过 `Countdown` 和 `Take`。它们都能延迟执行，都能只遍历一遍，看起来已经是「函数式」的样子了。
+[第 14 章](14-ienumerable)你用 `yield return` 写过 `Countdown` 和 `Take`。它们都能延迟执行，都能只遍历一遍，看起来已经是「函数式」的样子了。
 
 但需求一变，问题就来。今天要「金额大于 100 的订单」，明天要「按国家分组再取前三」，后天要「先排序再过滤」。每来一个组合，你就得写一个新方法，或者在调用点写一个 `foreach` 加一堆 `if`。算子本身只有几个，组合方式却有无数种。
 
@@ -304,7 +304,7 @@ var queryForm = orders
 
 `IEnumerable<T>` 在内存里跑，`IQueryable<T>` 把表达式树翻译成远端查询。
 
-`IEnumerable<T>` 收的是编译好的委托，`Where` 内部直接执行 `if (predicate(item))`。`IQueryable<T>` 收的是表达式树（[第 20 章](/guide/20-lambda)），EF Core 遍历这棵树拼出 SQL。同样一句 `Where(o => o.Amount > 100)`，在数组上是内存过滤，在 `DbSet` 上就变成了 `WHERE Amount > 100`。
+`IEnumerable<T>` 收的是编译好的委托，`Where` 内部直接执行 `if (predicate(item))`。`IQueryable<T>` 收的是表达式树（[第 20 章](20-lambda)），EF Core 遍历这棵树拼出 SQL。同样一句 `Where(o => o.Amount > 100)`，在数组上是内存过滤，在 `DbSet` 上就变成了 `WHERE Amount > 100`。
 
 所以在 EF Core 里，`ToList()` 之前延迟的不只是查询执行，还有「最终翻译成哪条 SQL」这个决定。
 

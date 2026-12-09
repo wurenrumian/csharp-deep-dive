@@ -4,7 +4,7 @@ title: 20. lambda 与闭包
 
 # 20. lambda 与闭包
 
-[第 15 章](/guide/15-delegate)你写过一个排序器，比较规则用委托传进去。当时为了让「两个数相减」这件事能被传递，你得先在类上声明一个方法：
+[第 15 章](15-delegate)你写过一个排序器，比较规则用委托传进去。当时为了让「两个数相减」这件事能被传递，你得先在类上声明一个方法：
 
 ```csharp
 static int CompareAscending(int a, int b)
