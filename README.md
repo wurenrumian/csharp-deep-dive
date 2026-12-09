@@ -12,7 +12,7 @@
 npm install
 npm run dev      # http://localhost:5173/csharp-deep-dive/
 npm run build    # 产物在 docs/.vitepress/dist
-npm run preview
+npm run preview  # http://localhost:4173/csharp-deep-dive/
 ```
 
 站点在 `docs/.vitepress/config.mts` 里设了 `base: '/csharp-deep-dive/'`，与线上子路径一致，所以本地开发也走 `http://localhost:5173/csharp-deep-dive/`。
