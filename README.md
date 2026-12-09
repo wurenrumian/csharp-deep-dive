@@ -10,10 +10,20 @@
 
 ```bash
 npm install
-npm run dev      # http://localhost:5173
+npm run dev      # http://localhost:5173/csharp-deep-dive/
 npm run build    # 产物在 docs/.vitepress/dist
 npm run preview
 ```
+
+站点在 `docs/.vitepress/config.mts` 里设了 `base: '/csharp-deep-dive/'`，与线上子路径一致，所以本地开发也走 `http://localhost:5173/csharp-deep-dive/`。
+
+## 部署
+
+推送到 `main` 后，`.github/workflows/deploy.yml` 会自动执行 `npm ci && npm run build`，把 `docs/.vitepress/dist` 发布到 GitHub Pages：
+
+<https://wurenrumian.github.io/csharp-deep-dive/>
+
+也可以在 Actions 页面手动触发 `workflow_dispatch`。不需要手动上传产物。
 
 ## 站点结构
 
